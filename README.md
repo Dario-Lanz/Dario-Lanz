@@ -6,7 +6,7 @@
 
 ### 🔧 Woran ich arbeite / What I'm working on
 - 📚 **[Promptregal](https://promptregal.app)**: Prompt-Bibliothek als Web-App / prompt library web app
-- ⚖️ **website-legal-check-de**: KURZBESCHREIBUNG DE / SHORT DESCRIPTION EN
+- ⚖️ **[website-legal-check-de]([url](https://github.com/Dario-Lanz/website-legal-check-de))**: KURZBESCHREIBUNG DE / SHORT DESCRIPTION EN
 - ✨ … und noch weitere spannende Projekte / … and more exciting projects
 
 ### 🧰 Tools
