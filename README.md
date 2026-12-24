@@ -9,6 +9,7 @@
 - ⚖️ **[website-legal-check-de](https://github.com/Dario-Lanz/website-legal-check-de)**: Prüft Websites auf deutsche und europäische Rechtspflichten / checks websites against German and EU legal duties
 - ⏰ **[Zwinkel](https://github.com/Dario-Lanz/Zwinkel-installation)**: Uhr mit Gesicht für ein kleines Touch-Display, mit Wecker, Radio und Spielen / clock with a face for a small touch display, with alarm, radio and games
 - ♟️ **[Chess Improver](https://dario-lanz.github.io/chess-improver-game/)**: Schach spielen und besser werden, direkt im Browser und auch als App / play chess and improve, right in your browser or as an app ([Code](https://github.com/Dario-Lanz/chess-improver-game))
+- 🧩 **[Puzzle Maker](https://dario-lanz.github.io/puzzlemaker-game/)**: Aus dem eigenen Foto ein Puzzle machen und direkt im Browser spielen, auch als App / turn your own photo into a jigsaw puzzle and play it right in your browser or as an app ([Code](https://github.com/Dario-Lanz/puzzlemaker-game))
 - ✨ … und noch weitere spannende Projekte / … and more exciting projects
 
 ### 🧰 Tools
