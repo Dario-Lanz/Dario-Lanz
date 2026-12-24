@@ -6,7 +6,7 @@
 
 ### 🔧 Woran ich arbeite / What I'm working on
 - 📚 **[Promptregal](https://promptregal.app)**: Prompt-Bibliothek als Web-App / prompt library web app
-- ⚖️ **[website-legal-check-de](https://github.com/Dario-Lanz/website-legal-check-de)**: KURZBESCHREIBUNG DE / SHORT DESCRIPTION EN
+- ⚖️ **[website-legal-check-de](https://github.com/Dario-Lanz/website-legal-check-de)**: Prüft Websites auf deutsche und europäische Rechtspflichten / checks websites against German and EU legal duties
 - ⏰ **[Zwinkel](https://github.com/Dario-Lanz/Zwinkel-installation)**: Uhr mit Gesicht für ein kleines Touch-Display, mit Wecker, Radio und Spielen / clock with a face for a small touch display, with alarm, radio and games
 - ✨ … und noch weitere spannende Projekte / … and more exciting projects
 
