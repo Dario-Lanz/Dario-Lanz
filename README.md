@@ -8,6 +8,7 @@
 - 📚 **[Promptregal](https://promptregal.app)**: Prompt-Bibliothek als Web-App / prompt library web app
 - ⚖️ **[website-legal-check-de](https://github.com/Dario-Lanz/website-legal-check-de)**: Prüft Websites auf deutsche und europäische Rechtspflichten / checks websites against German and EU legal duties
 - ⏰ **[Zwinkel](https://github.com/Dario-Lanz/Zwinkel-installation)**: Uhr mit Gesicht für ein kleines Touch-Display, mit Wecker, Radio und Spielen / clock with a face for a small touch display, with alarm, radio and games
+- ♟️ **[Chess Improver](https://dario-lanz.github.io/chess-improver/)**: Schach spielen und besser werden, direkt im Browser und auch als App / play chess and improve, right in your browser or as an app ([Code](https://github.com/Dario-Lanz/chess-improver))
 - ✨ … und noch weitere spannende Projekte / … and more exciting projects
 
 ### 🧰 Tools
