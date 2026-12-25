@@ -11,6 +11,7 @@
 - ♟️ **[Chess Improver](https://dario-lanz.github.io/chess-improver-game/)**: Schach spielen und besser werden, direkt im Browser und auch als App / play chess and improve, right in your browser or as an app ([Code](https://github.com/Dario-Lanz/chess-improver-game))
 - 🧩 **[Puzzle Maker](https://dario-lanz.github.io/puzzlemaker-game/)**: Aus dem eigenen Foto ein Puzzle machen und direkt im Browser spielen, auch als App / turn your own photo into a jigsaw puzzle and play it right in your browser or as an app ([Code](https://github.com/Dario-Lanz/puzzlemaker-game))
 - 🌍 **[Energiewende-Weltatlas](https://dario-lanz.github.io/energiewende-weltatlas/)**: Stand der Energiewende für 231 Länder und Gebiete mit Weltkarte, Vergleich und Rechner, direkt im Browser / state of the energy transition for 231 countries and territories with world map, comparison and calculator, right in your browser ([Code](https://github.com/Dario-Lanz/energiewende-weltatlas))
+- 🧮 **[Energiewende-Rechner](https://dario-lanz.github.io/energiewende-weltatlas/#/rechner)**: Ausrechnen, was Wind- und Sonnenstrom ersetzen können, von der ganzen Welt bis zum einzelnen Kraftwerk, Teil des Weltatlas / work out what wind and solar power can replace, from the whole world down to a single power plant, part of the atlas
 - ✨ … und noch weitere spannende Projekte / … and more exciting projects
 
 ### 🧰 Tools
